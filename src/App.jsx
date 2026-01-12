@@ -14,7 +14,7 @@ function App() {
           </div>
           <div className="buttons">
             <button className='tp' >English</button>
-            <button>Sign In</button>
+            <button className='hover-red-btn' >Sign In</button>
           </div>
         </nav>
         <div className="mainarea">
@@ -25,7 +25,7 @@ function App() {
           </div>
           <div className="mainbuttons">
             <input className='tp' type="email" placeholder='Email address' />
-            <button type='submit'>Get started <div>&gt;</div> </button>
+            <button type='submit' className='hover-red-btn' >Get started <div>&gt;</div> </button>
           </div>
         </div>
         <div className="bg"></div>
@@ -119,7 +119,7 @@ function App() {
           <p>Ready to watch? Enter you email to create or restart your membership.</p>
           <div className="mainbuttons">
             <input className='tp email-input' type="email" placeholder='Email address' />
-            <button type='submit'>Get started <div>&gt;</div> </button>
+            <button type='submit' className='hover-red-btn'>Get started <div>&gt;</div> </button>
           </div>
         </div>
         <div className="main-footer">
