@@ -289,7 +289,8 @@ footer{
 .contactnum p{
   margin: 75px 0px 40px;
 }
-.contactnum p span{
+.contactnum p a{
+  color: inherit;
   text-decoration: underline;
   cursor: pointer;
 }
@@ -303,10 +304,11 @@ footer{
   width: 300px;
   height: 35px;
   list-style: none;
-  text-decoration: underline;
   font-size: 13px;
   font-weight: 400;
-  cursor: pointer;
+}
+.links ul li a{
+  color: inherit;
 }
 .outro{
   margin-top: 40px;

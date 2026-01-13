@@ -124,31 +124,31 @@ function App() {
         </div>
         <div className="main-footer">
           <div className="contactnum">
-            <p>Question? Call <span>000-800-919-1743</span></p>
+            <p>Question? Call <a href="tel:000-800-919-1743">000-800-919-1743</a></p>
           </div>
           <div className="links">
             <ul>
-              <li>FAQ</li>
-              <li>Help Center</li>
-              <li>Account</li>
-              <li>Media Center</li>
+              <li><a href="https://help.netflix.com/support/412">FAQ</a></li>
+              <li><a href="https://help.netflix.com">Help Center</a></li>
+              <li><a href="httpe://netflix.com/youraccount">Account</a></li>
+              <li><a href="https://media.netflix.com">Media Center</a></li>
             </ul>
             <ul>
-              <li>Investor Relation</li>
-              <li>Jobs</li>
-              <li>Ways to Watch</li>
-              <li>Terms of Use</li>
+              <li><a href="https://ir.netflix.com">Investor Relation</a></li>
+              <li><a href="https://jobs.netflix.com/jobs">Jobs</a></li>
+              <li><a href="https://netflix.com/watch">Ways to Watch</a></li>
+              <li><a href="https://help.netflix.com/legal/termsofuse">Terms of Use</a></li>
             </ul>
             <ul>
-              <li>Privacy</li>
-              <li>Cookie Preference</li>
-              <li>Corporate Information</li>
-              <li>Contact</li>
+              <li><a href="https://help.netflix.com/legal/privacy">Privacy</a></li>
+              <li><a href="">Cookie Preference</a></li>
+              <li><a href="https://help.netflix.com/legal/corpinfo">Corporate Information</a></li>
+              <li><a href="https://help.netflix.com/contactus">Contact</a></li>
             </ul>
             <ul>
-            <li>Speed Test</li>
-            <li>Legal Notices</li>
-            <li>Only on Netflix</li>
+            <li><a href="https://fast.com">Speed Test</a></li>
+            <li><a href="https://help.netflix.com/legal/notices">Legal Notices</a></li>
+            <li><a href="https://www.netflix.com/in/browse/genre/839338">Only on Netflix</a></li>
             </ul>
           </div>
           <div className="outro">
