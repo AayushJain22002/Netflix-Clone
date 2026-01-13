@@ -5,9 +5,11 @@
   padding: 0;
   font-family: "Poppins", sans-serif;
 }
-:root{
+
+:root {
   --redcolor: #E50914;
 }
+
 header {
   background-color: rgba(0, 0, 0, 0.454);
   position: relative;
@@ -60,9 +62,16 @@ header {
   z-index: 1;
   width: 100%;
   height: 100vh;
-  /* background-repeat: no-repeat; */
-  /* background-image: linear-gradient(to bottom right, rgba(0, 0, 0, 0.612) rgba(0, 0, 0, 0.356)); */
   background-color: rgba(0, 0, 0, 0.653);
+}
+
+.bg {
+  width: 100%;
+  height: 100vh;
+  position: relative;
+  background-image: url("/bg.jpg");
+  background-position: center center;
+  background-repeat: no-repeat;
 }
 
 .maincontent {
@@ -80,7 +89,7 @@ header {
   font-size: 55px;
   width: 45vw;
   display: flex;
-  margin-left: 111px; 
+  margin-left: 111px;
   line-height: 140%;
 }
 
@@ -133,16 +142,6 @@ header {
   font-weight: 300;
 }
 
-.bg {
-  width: 100%;
-  height: 100vh;
-  position: relative;
-  background-image: url("/bg.jpg");
-  background-position: center center;
-  background-repeat: no-repeat;
-
-}
-
 .tp {
   background-color: rgba(0, 0, 0, 0.541);
 }
@@ -173,10 +172,11 @@ main {
 
 .trendingcards {
   display: flex;
-  gap: 50px;
+  gap: 20px;
 }
 
 .trendingcards img {
+  width: 19%;
   border-radius: 15px;
 }
 
@@ -210,11 +210,13 @@ main {
   padding: 20px 15px;
   border-radius: 15px;
 }
-.cardtext{
+
+.cardtext {
   display: flex;
   flex-direction: column;
   gap: 10px;
 }
+
 .cardtext h2 {
   font-size: 22px;
   font-weight: 700;
@@ -236,19 +238,20 @@ main {
   width: 30%;
 }
 
-.faq{
+.faq {
   display: flex;
   flex-direction: column;
   gap: 9px;
 }
 
-.faq h3{
+.faq h3 {
   font-weight: 500;
   font-size: 24px;
   padding-top: 50px;
   width: fit-content;
 }
-.faqcard{
+
+.faqcard {
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -256,23 +259,26 @@ main {
   background-color: #2D2D2D;
   cursor: pointer;
 }
-.faqcard p{
+
+.faqcard p {
   font-size: 24px;
   font-weight: 400;
 }
 
-footer{
+footer {
   background-color: black;
   height: 100%;
   padding: 50px 150px;
   color: white;
 }
-.ready-to-watch-footer{
+
+.ready-to-watch-footer {
   display: flex;
   gap: 10px;
   flex-direction: column;
 }
-.ready-to-watch-footer p{
+
+.ready-to-watch-footer p {
   color: white;
   display: flex;
   justify-content: center;
@@ -280,57 +286,325 @@ footer{
   font-weight: 400;
   font-size: 15px;
 }
-.email-input{
+
+.email-input {
   padding: 16px 200px 16px 20px !important;
 }
-.main-footer{
+
+.main-footer {
   color: rgba(255, 255, 255, 0.7);
 }
-.contactnum p{
+
+.contactnum p {
   margin: 75px 0px 40px;
 }
-.contactnum p a{
+
+.contactnum p a {
   color: inherit;
   text-decoration: underline;
   cursor: pointer;
 }
 
-.links ul{
+.links ul {
   display: flex;
   flex-wrap: wrap;
   box-sizing: border-box;
 }
-.links ul li{
+
+.links ul li {
   width: 300px;
   height: 35px;
   list-style: none;
   font-size: 13px;
   font-weight: 400;
 }
-.links ul li a{
+
+.links ul li a {
   color: inherit;
 }
-.outro{
+
+.outro {
   margin-top: 40px;
   display: flex;
   flex-direction: column;
   gap: 40px;
 }
-.last-line{
+
+.last-line {
   font-size: 12px;
   color: rgba(255, 255, 255, 0.537);
 }
-.last-line a{
-  color: rgb(68, 142, 244);;
+
+.last-line a {
+  color: rgb(68, 142, 244);
+  ;
 }
-button{
+
+button {
   cursor: pointer;
 }
-.hover-red-btn:hover{
+
+.hover-red-btn:hover {
   background-color: rgba(255, 0, 0, 0.721) !important;
   transition-duration: 300ms;
 }
-.faqcard:hover{
+
+.faqcard:hover {
   background-color: rgb(86, 78, 78);
   transition-duration: 100ms;
+}
+
+/* ***************** Media Queries ***************** */
+
+@media screen and (max-width: 500px) {
+  * {
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    margin: 10px 5vw 10px 5vw;
+    width: 90%;
+  }
+
+  .netlogo img {
+    width: 20vw;
+    height: 8vh;
+  }
+
+  .maincontent {
+    margin-top: 150px;
+    width: 100vw;
+    padding: 0px 20px 0px 20px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .maincontent h1 {
+    font-size: 35px;
+    margin-top: 50px;
+    margin-left: 0;
+    width: fit-content;
+  }
+
+  .maincontent p {
+    font-size: 12px;
+  }
+
+  .mainarea {
+    height: 80vh;
+  }
+
+  .bg {
+    height: 80vh;
+  }
+
+  .mainbuttons {
+    flex-direction: column;
+  }
+
+  .mainbuttons input {
+    padding: 16px 20px;
+    width: 60vw;
+  }
+
+  main {
+    padding: 20px 30px;
+  }
+
+  .trending h3 {
+    padding: 20px 0;
+  }
+
+  .trendingcards {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .trendingcards img {
+    border-radius: 15px;
+    width: 40vw;
+  }
+
+  .more h3 {
+    padding: 30px 0;
+  }
+
+  .reasoncards {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .card {
+    height: 30vh;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 15px;
+  }
+
+  .cardimg img {
+    width: 60px;
+  }
+
+  .faq h3 {
+    font-size: 20px;
+    padding: 30px 0;
+  }
+
+  .faqcard {
+    padding: 10px 20px;
+  }
+
+  .faqcard p {
+    font-size: 20px;
+    font-weight: 400;
+  }
+
+  footer {
+    height: 100%;
+    padding: 40px 30px;
+  }
+
+  .email-input {
+    box-sizing: border-box;
+    width: 100% !important;
+  }
+
+  .links ul li {
+    width: 40vw;
+  }
+
+  .outro {
+    gap: 20px;
+  }
+}
+
+@media only screen and (max-width: 900px) {
+  * {
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    margin: 10px 5vw 10px 5vw;
+    width: 90%;
+  }
+
+  .netlogo img {
+    width: 20vw;
+    height: 8vh;
+  }
+
+  .maincontent {
+    margin-top: 150px;
+    width: 100vw;
+    padding: 0px 20px 0px 20px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .maincontent h1 {
+    font-size: 35px;
+    margin-top: 50px;
+    margin-left: 0;
+    width: fit-content;
+  }
+
+  .maincontent p {
+    font-size: 12px;
+  }
+
+  .mainarea {
+    height: 80vh;
+  }
+
+  .bg {
+    height: 80vh;
+  }
+
+  .mainbuttons {
+    flex-direction: column;
+  }
+
+  .mainbuttons input {
+    padding: 16px 20px;
+    width: 60vw;
+  }
+
+  main {
+    padding: 20px 30px;
+  }
+
+  .trending h3 {
+    font-size: 35px;
+    padding: 20px 0;
+  }
+
+  .trendingcards {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .trendingcards img {
+    border-radius: 15px;
+    width: 30vw;
+  }
+
+  .more h3 {
+    font-size: 35px;
+    padding: 30px 0;
+  }
+
+  .reasoncards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .card {
+    width: 49%;
+    box-sizing: border-box;
+    padding: 20px 15px;
+    gap: 20px;
+  }
+
+  .cardimg img {
+    width: 60px;
+  }
+
+  .faq h3 {
+    font-size: 20px;
+    padding: 30px 0;
+  }
+
+  .faqcard {
+    padding: 10px 20px;
+  }
+
+  .faqcard p {
+    font-size: 20px;
+    font-weight: 400;
+  }
+
+  footer {
+    height: 100%;
+    padding: 40px 30px;
+  }
+
+  .email-input {
+    box-sizing: border-box;
+    width: 60% !important;
+  }
+
+  .links ul li {
+    width: 40vw;
+  }
+
+  .outro {
+    gap: 20px;
+  }
 }
