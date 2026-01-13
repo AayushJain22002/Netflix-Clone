@@ -203,7 +203,7 @@ main {
 .card {
   /* background-image: linear-gradient(to bottom right, #192246, #1d172e, #210e18); */
   background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
-  width: 25%;
+  width: 24%;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
@@ -356,133 +356,7 @@ button {
 
 /* ***************** Media Queries ***************** */
 
-@media screen and (max-width: 500px) {
-  * {
-    overflow-x: hidden;
-  }
-
-  .navbar {
-    margin: 10px 5vw 10px 5vw;
-    width: 90%;
-  }
-
-  .netlogo img {
-    width: 20vw;
-    height: 8vh;
-  }
-
-  .maincontent {
-    margin-top: 150px;
-    width: 100vw;
-    padding: 0px 20px 0px 20px;
-    align-items: center;
-    justify-content: center;
-    box-sizing: border-box;
-  }
-
-  .maincontent h1 {
-    font-size: 35px;
-    margin-top: 50px;
-    margin-left: 0;
-    width: fit-content;
-  }
-
-  .maincontent p {
-    font-size: 12px;
-  }
-
-  .mainarea {
-    height: 80vh;
-  }
-
-  .bg {
-    height: 80vh;
-  }
-
-  .mainbuttons {
-    flex-direction: column;
-  }
-
-  .mainbuttons input {
-    padding: 16px 20px;
-    width: 60vw;
-  }
-
-  main {
-    padding: 20px 30px;
-  }
-
-  .trending h3 {
-    padding: 20px 0;
-  }
-
-  .trendingcards {
-    display: flex;
-    gap: 5px;
-    flex-wrap: wrap;
-  }
-
-  .trendingcards img {
-    border-radius: 15px;
-    width: 40vw;
-  }
-
-  .more h3 {
-    padding: 30px 0;
-  }
-
-  .reasoncards {
-    display: flex;
-    flex-direction: column;
-    flex-wrap: wrap;
-    gap: 10px;
-  }
-
-  .card {
-    height: 30vh;
-    width: 100%;
-    box-sizing: border-box;
-    padding: 20px 15px;
-  }
-
-  .cardimg img {
-    width: 60px;
-  }
-
-  .faq h3 {
-    font-size: 20px;
-    padding: 30px 0;
-  }
-
-  .faqcard {
-    padding: 10px 20px;
-  }
-
-  .faqcard p {
-    font-size: 20px;
-    font-weight: 400;
-  }
-
-  footer {
-    height: 100%;
-    padding: 40px 30px;
-  }
-
-  .email-input {
-    box-sizing: border-box;
-    width: 100% !important;
-  }
-
-  .links ul li {
-    width: 40vw;
-  }
-
-  .outro {
-    gap: 20px;
-  }
-}
-
-@media only screen and (max-width: 900px) {
+@media only screen and (max-width: 900px){
   * {
     overflow-x: hidden;
   }
@@ -598,6 +472,131 @@ button {
   .email-input {
     box-sizing: border-box;
     width: 60% !important;
+  }
+
+  .links ul li {
+    width: 40vw;
+  }
+
+  .outro {
+    gap: 20px;
+  }
+}
+@media screen and (max-width: 500px) {
+  * {
+    overflow-x: hidden;
+  }
+
+  .navbar {
+    margin: 10px 5vw 10px 5vw;
+    width: 90%;
+  }
+
+  .netlogo img {
+    width: 20vw;
+    height: 8vh;
+  }
+
+  .maincontent {
+    margin-top: 150px;
+    width: 100vw;
+    padding: 0px 20px 0px 20px;
+    align-items: center;
+    justify-content: center;
+    box-sizing: border-box;
+  }
+
+  .maincontent h1 {
+    font-size: 35px;
+    margin-top: 50px;
+    margin-left: 0;
+    width: fit-content;
+  }
+
+  .maincontent p {
+    font-size: 12px;
+  }
+
+  .mainarea {
+    height: 80vh;
+  }
+
+  .bg {
+    height: 80vh;
+  }
+
+  .mainbuttons {
+    flex-direction: column;
+  }
+
+  .mainbuttons input {
+    padding: 16px 20px;
+    width: 60vw;
+  }
+
+  main {
+    padding: 20px 30px;
+  }
+
+  .trending h3 {
+    padding: 20px 0;
+  }
+
+  .trendingcards {
+    display: flex;
+    gap: 5px;
+    flex-wrap: wrap;
+  }
+
+  .trendingcards img {
+    border-radius: 15px;
+    width: 40vw;
+  }
+
+  .more h3 {
+    padding: 30px 0;
+  }
+
+  .reasoncards {
+    display: flex;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 10px;
+  }
+
+  .card {
+    height: 30vh;
+    width: 100%;
+    box-sizing: border-box;
+    padding: 20px 15px;
+  }
+
+  .cardimg img {
+    width: 60px;
+  }
+
+  .faq h3 {
+    font-size: 20px;
+    padding: 30px 0;
+  }
+
+  .faqcard {
+    padding: 10px 20px;
+  }
+
+  .faqcard p {
+    font-size: 20px;
+    font-weight: 400;
+  }
+
+  footer {
+    height: 100%;
+    padding: 40px 30px;
+  }
+
+  .email-input {
+    box-sizing: border-box;
+    width: 100% !important;
   }
 
   .links ul li {
